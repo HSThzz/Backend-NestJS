@@ -1,9 +1,10 @@
 import { Module } from '@nestjs/common';
 import { AppController } from './app.controller';
 import { AppService } from './app.service';
+import { FilmeModule } from 'src/filmes/filme.module';
 
 @Module({
-  imports: [],
+  imports: [FilmeModule],
   controllers: [AppController],
   providers: [AppService],
 })
